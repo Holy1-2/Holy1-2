@@ -105,8 +105,8 @@
 
 - 🇬🇧 **English:** IELTS Academic – Overall Band 6.5
 - 🇷🇼 **Kinyarwanda:** Fluent
-- 🇫🇷 **French:** [Add proficiency level]
-- 🇸🇿 **Swahili:** [Add proficiency level]
+- 🇫🇷 **French:** Basic
+- 🇸🇿 **Swahili:** Basic
 
 ### 🏅 English Language Certification
 
