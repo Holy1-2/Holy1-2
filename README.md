@@ -100,7 +100,19 @@
 - 📱 **Agakaye** – A mobile application designed to help shopkeepers manage customer debts and payment reminders.
 - 🎬 **Lumora** – A desktop media management application for organizing and playing multimedia files.
 - 🔗 **Clip Syncer** – A software project focused on clipboard management and productivity.
+- 
+## 🌍 Languages & English Proficiency
 
+- 🇬🇧 **English:** IELTS Academic – Overall Band 6.5
+- 🇷🇼 **Kinyarwanda:** Fluent
+- 🇫🇷 **French:** [Add proficiency level]
+- 🇸🇿 **Swahili:** [Add proficiency level]
+
+### 🏅 English Language Certification
+
+![IELTS](https://img.shields.io/badge/IELTS_Academic-6.5_Band-2E8B57?style=for-the-badge&logo=britishcouncil&logoColor=white)
+
+*International English Language Testing System (IELTS) *
 
 ## 🧠 Interests
 
