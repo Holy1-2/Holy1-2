@@ -110,7 +110,7 @@
 
 ### 🏅 English Language Certification
 
-![IELTS](https://img.shields.io/badge/IELTS_Academic_Band-2E8B57?style=for-the-badge&logo=britishcouncil&logoColor=white)
+![IELTS](https://img.shields.io/badge/IELTS_Academic-2E8B57?style=for-the-badge&logo=britishcouncil&logoColor=white)
 
 *International English Language Testing System (IELTS) *
 
