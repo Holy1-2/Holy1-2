@@ -60,13 +60,39 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 
-### 📊 Productivity & Microsoft Office
+### 📊 Productivity, Office & Collaboration Tools
+
+**Microsoft Office**
 
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?logo=microsoftword&logoColor=white)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoftexcel&logoColor=white)
 ![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?logo=microsoftpowerpoint&logoColor=white)
+![Microsoft Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?logo=microsoftoutlook&logoColor=white)
+![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?logo=microsoftteams&logoColor=white)
 
----
+**Google Workspace**
+
+![Google Docs](https://img.shields.io/badge/Google_Docs-4285F4?logo=googledocs&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?logo=googlesheets&logoColor=white)
+![Google Slides](https://img.shields.io/badge/Google_Slides-FBBC04?logo=googleslides&logoColor=black)
+![Google Drive](https://img.shields.io/badge/Google_Drive-4285F4?logo=googledrive&logoColor=white)
+![Google Forms](https://img.shields.io/badge/Google_Forms-7248B9?logo=googleforms&logoColor=white)
+![Google Meet](https://img.shields.io/badge/Google_Meet-00897B?logo=googlemeet&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=white)
+![Google Calendar](https://img.shields.io/badge/Google_Calendar-4285F4?logo=googlecalendar&logoColor=white)
+
+**Project Management & Collaboration**
+
+![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?logo=trello&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?logo=slack&logoColor=white)
+![Zoom](https://img.shields.io/badge/Zoom-0B5CFF?logo=zoom&logoColor=white)
+
+**Other Productivity Tools**
+
+![Canva](https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white)
+![Adobe Acrobat](https://img.shields.io/badge/Adobe_Acrobat-EC1C24?logo=adobeacrobatreader&logoColor=white)
+![Dropbox](https://img.shields.io/badge/Dropbox-0061FF?logo=dropbox&logoColor=white)
 
 ## 🚀 Featured Projects
 
