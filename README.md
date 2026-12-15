@@ -101,16 +101,6 @@
 - 🎬 **Lumora** – A desktop media management application for organizing and playing multimedia files.
 - 🔗 **Clip Syncer** – A software project focused on clipboard management and productivity.
 
----
-
-## 🎓 Education
-
-**TVET Level 5 – Software Development**  
-Muhabura Integrated Polytechnic College | 2023–2026
-
-🏆 Final National Examination Result: **85.16%**
-
----
 
 ## 🧠 Interests
 
